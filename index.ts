@@ -13,7 +13,6 @@ import {
 import { readdirSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath, pathToFileURL } from "url";
-import { db } from "./db";
 import { autoRoles, reactionRoles, linkBlockConfig } from "./db";
 import { and, eq } from "drizzle-orm";
 
