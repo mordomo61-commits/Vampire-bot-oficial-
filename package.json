@@ -4,7 +4,8 @@
   "description": "Vampire#8151 — Bot Discord completo com tickets, economia, minigames, moderação e mais.",
   "type": "module",
   "scripts": {
-    "start": "node --loader tsx/esm src/index.ts",
+    "start": "npm run build && node dist/index.js",
+"build": "tsc",
     "dev": "tsx watch src/index.ts",
     "deploy": "tsx src/deploy.ts",
     "db:push": "drizzle-kit push --config drizzle.config.ts"
